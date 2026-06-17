@@ -17,7 +17,7 @@ This is a desktop emotion-sensing application powered by Computer Vision and Blu
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/Enola-Eve.git
+git clone https://github.com/Enola-Eve/Cyanora_Qingyou_desktop.git
 cd Enola-Eve
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
@@ -33,5 +33,3 @@ use (python emotion.py) to start procedure
 - Music will auto-play based on your detected emotion
 
 ## License
-
-MIT License
