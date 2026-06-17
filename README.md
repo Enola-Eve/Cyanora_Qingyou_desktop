@@ -23,6 +23,7 @@ python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 if you get numpy errors: pip install "numpy<2,0"
+```
 
 ## Usage
 
