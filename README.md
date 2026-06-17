@@ -34,3 +34,5 @@ use (python emotion.py) to start procedure
 - Music will auto-play based on your detected emotion
 
 ## License
+
+MIT License
